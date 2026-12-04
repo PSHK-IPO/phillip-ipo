@@ -123,7 +123,6 @@
   ul.clean { list-style: none; padding: 0; }
   ul.clean li { padding: 5px 0 5px 16px; position: relative; font-size: 13.5px; text-align: left; }
   ul.clean li::before { content: "•"; position: absolute; left: 2px; color: var(--gold); font-weight: 700; }
-  ul.clean li.risk::before { color: #c53030; }
   ul.clean li b { color: var(--navy); }
   .risk { color: #c53030; }
   .meta-line { font-size: 13.5px; text-align: left; }
@@ -274,64 +273,6 @@ window.CMS_CONFIG = {
     return;
   }
 
-  // ========== 晶存科技硬編碼資料（第一名） ==========
-  var JINGCUN = {
-    id: "jingcun",
-    tier: "top",
-    rank: 1,
-    active: true,
-    name_zh: "晶存科技",
-    stars: "★★★★★",
-    badge_extra: "首推",
-    tagline: "獨立嵌入式存儲 · 2025年出貨量全球獨立廠商第一",
-    one_liner: "中國內地領先的獨立嵌入式存儲器廠商。按2025年出貨量計全球獨立廠商第一（約8.8%）；按收入計全球獨立第六、中國內地第四。",
-    fund_text: "待定（H股）",
-    sponsors: "招商證券（香港）、國泰君安融資",
-    phip_url: "https://www1.hkexnews.hk/app/sehk/2026/108385/documents/sehk26112501531_c.pdf",
-    kpis_json: [
-      { label: "2026H1 收入", value: "120.2 億", up: true },
-      { label: "2026H1 淨利", value: "40.3 億", up: true },
-      { label: "2026H1 毛利率", value: "42.1%", up: true },
-      { label: "2025 出貨量排名", value: "全球獨立廠商 #1", up: true }
-    ],
-    position_json: [
-      "弗若斯特沙利文：2025年按出貨量，全球嵌入式存儲獨立廠商第一（約8.8%市佔）",
-      "2025年按收入，全球獨立廠商第六、中國內地第四",
-      "產品線覆蓋 DRAM（DDR／LPDDR）、NAND（eMMC／UFS）、多芯片封裝（eMCP／uMCP／ePOP），另有 SSD 與內存條",
-      "子公司妙存科技具備 NAND 主控芯片自研能力（專精特新「小巨人」）",
-      "品牌：RAYSON®、ARTMEM®；終端應用涵蓋手機、筆電、平板、智慧家居、可穿戴、AI 終端等"
-    ],
-    pros_json: [
-      "週期彈性極強：2026H1 收入同比 +483%、淨利約 40 億，毛利率由 2023 年 8.9% 拉升至 42.1%，充分吃到本輪存儲漲價與 AI 需求",
-      "出貨量領先：獨立廠商出貨量第一，客戶與渠道基礎較厚，LPDDR 等產品在消費電子有明顯份額",
-      "主控自研：eMMC／UFS 主控自研，eMCP／ePOP 可整合 DRAM，方案完整度高於純貿易型模組商",
-      "產品結構向 DRAM 傾斜：2026H1 DRAM 產品佔嵌入式存儲收入約 74.9%，本輪漲價受益最大",
-      "募資用途清晰：擬投向 AI 高性能 DRAM、主控升級、測試基地、車規／工規產品，貼合產業升級方向"
-    ],
-    risks_json: [
-      "供應商高度集中：2026H1 最大單一供應商採購佔比 82.6%，前五大合計 93.1%。供應中斷或議價能力弱將直接影響毛利與交付",
-      "存貨規模巨大：2026年6月末存貨約 121.6 億元，佔流動資產約 86%。若存儲價格回落，減值與現金流壓力顯著",
-      "經營現金流流出：2026H1 經營活動現金淨流出約 28 億，業務擴張與備貨同步消耗現金",
-      "純週期生意屬性：無自有晶圓產能，利潤高度依賴顆粒價格與終端需求，下行週期毛利率可快速壓縮（歷史低點僅約 9%）",
-      "客戶集中與應收風險：五大客戶佔比仍有一定集中度，下游去庫或延遲付款會放大波動",
-      "上市後流通與估值：擬發行 H 股規模相對有限，同時有境內股份全流通安排，需關注解禁與定價情緒"
-    ],
-    peer_json: {
-      title: "同行對比：晶存科技 vs 兆易創新（GigaDevice，603986.SH）",
-      note: "兩者都受惠於存儲週期與 AI，但商業模式、產業位置與風險結構明顯不同。下表為簡要對照，供打新／配置時區分。",
-      headers: ["維度", "晶存科技（擬上市）", "兆易創新（已上市）"],
-      rows: [
-        ["產業位置", "獨立嵌入式存儲模組／方案商\n買晶圓／顆粒 → 主控 + 封測 → 成品", "上游芯片設計原廠（Fabless）\nNOR／利基 DRAM 設計 + 代工"],
-        ["核心產品", "DDR／LPDDR、eMMC／UFS、eMCP／ePOP 等嵌入式成品", "NOR Flash（全球前列）、利基型 DRAM、MCU、模擬"],
-        ["DRAM 角色", "2026H1 佔嵌入式收入約 75%，本輪漲價最大受益者之一", "利基 DRAM 為重要增長引擎；與長鑫合作代工，目標擴大國產利基份額"],
-        ["技術壁壘", "主控自研 + 固件 + 封測工藝；仍高度依賴上游晶圓供應", "芯片設計能力更強；NOR 與 MCU 有長期客戶與認證護城河"],
-        ["週期彈性", "極高（價格上行時利潤暴增，下行時毛利可快速回落）", "中高（產品線更分散，NOR＋MCU 可部分對沖）"],
-        ["主要風險", "供應商集中（單一最高 82%+）、存貨過重、現金流與減值", "代工產能與價格、利基 DRAM 競爭、研發投入持續性"],
-        ["適合投資者", "看好本輪存儲景氣延續、能承受高波動與打新破發風險者", "偏好已上市、產品線較均衡、有 NOR／MCU 基本盤的投資者"]
-      ]
-    }
-  };
-
   var companies = [];
   var counts = {};
   var busy = false;
@@ -390,8 +331,9 @@ window.CMS_CONFIG = {
       peer.rows.forEach(function (row) {
         h += "<tr>";
         row.forEach(function (cell, i) {
-          if (row.length === 1) h += "<td colspan=\"" + peer.headers.length + "\">" + esc(cell).replace(/\n/g, "<br>") + "</td>";
-          else h += "<td>" + esc(cell).replace(/\n/g, "<br>") + "</td>";
+          var span = (row.length === 2 && i === 1 && peer.headers.length === 3) ? "" : "";
+          if (row.length === 1) h += "<td colspan=\"" + peer.headers.length + "\">" + esc(cell) + "</td>";
+          else h += "<td>" + esc(cell) + "</td>";
         });
         h += "</tr>";
       });
@@ -399,16 +341,6 @@ window.CMS_CONFIG = {
     }
     h += "</div>";
     return h;
-  }
-
-  function ensureJingcunFirst(list) {
-    // 移除 DB 裡可能已有的同名／同 id，再把硬編碼晶存插到最前面
-    var filtered = (list || []).filter(function (c) {
-      var id = (c.id || "").toLowerCase();
-      var name = (c.name_zh || "");
-      return id !== "jingcun" && name.indexOf("晶存") === -1;
-    });
-    return [JINGCUN].concat(filtered);
   }
 
   function renderPage() {
@@ -481,7 +413,7 @@ window.CMS_CONFIG = {
         var link = safeUrl(c.phip_url);
         if (link) html += "<p class=\"link meta-line\" style=\"margin-top:4px;\"><a href=\"" + esc(link) + "\" target=\"_blank\" rel=\"noopener\">聆訊後資料集 / 披露易</a></p>";
       }
-      html += renderPeer(c.peer_json, c.id === "jingcun");
+      html += renderPeer(c.peer_json, i === 2);
       html += "</div></div>";
     });
 
@@ -690,25 +622,24 @@ window.CMS_CONFIG = {
     if (res.error) {
       var cached = readCache();
       if (cached && cached.list && cached.list.length) {
-        companies = ensureJingcunFirst(cached.list);
+        companies = cached.list;
         normalize(companies);
         renderPage();
-        setBar("資料庫暫時連不上，先顯示上次成功的內容（已強制晶存為第一名）。正在重試…", true);
+        setBar("資料庫暫時連不上，先顯示上次成功的內容。正在重試…", true);
       } else {
-        // 完全離線也顯示晶存
-        companies = [JINGCUN];
-        renderPage();
-        setBar("資料庫連不上，僅顯示硬編碼的晶存科技。", true);
+        document.getElementById("app").innerHTML = "<p class=\"loading\">載入失敗：" + esc(res.error.message || res.error) + "<br>請確認已執行 01_schema.sql 與 02_seed.sql。頁面會自動再試。</p>";
+        setBar("載入失敗", true);
       }
       setTimeout(init, 8000);
       return;
     }
-    companies = ensureJingcunFirst(res.data || []);
-    normalize(companies);
-    // 若 DB 裡沒有其他 top，至少保證晶存在
-    if (!companies.some(function (c) { return c.tier === "top"; })) {
-      companies = ensureJingcunFirst([]);
+    companies = res.data || [];
+    if (!companies.length) {
+      document.getElementById("app").innerHTML = "<p class=\"loading\">尚無公司資料。請先在 Supabase 執行 02_seed.sql，或用後台新增。</p>";
+      setBar("無資料", true);
+      return;
     }
+    normalize(companies);
     try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ list: companies })); } catch (e) {}
     renderPage();
     await fetchVotes();
